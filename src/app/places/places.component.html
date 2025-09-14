@@ -1,0 +1,15 @@
+<!-- <p>places works!</p>
+<div class="container">
+    <h1>{{ placeName }}</h1>
+    <ul>
+      <li *ngFor="let item of placeData">
+        <strong>{{ item.title }}</strong>: {{ item.description }}
+      </li>
+    </ul>
+  </div> -->
+  <div *ngFor="let place of placeData">
+    <h2>{{ place.name }}</h2>
+    <img [src]="" alt="{{ place.name }}" />
+    <p>{{ place.description }}</p>
+  </div>
+  

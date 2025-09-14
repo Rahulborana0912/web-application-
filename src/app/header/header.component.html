@@ -1,0 +1,19 @@
+<div class="done">
+    <button class="menu-btn" (click)="openSidebar()">☰ Menu</button>
+    
+    <h1>ExploarUdaipur</h1>
+   
+    <app-searchbar (searchEvent)="handleSearch($event)"></app-searchbar>
+    <ul class="side">
+      <li><a  href="#">Hotels</a></li>
+      <li><a class="side" (click)="openTopbar()">Places to Visit</a></li>
+      <li><a routerLink="/Home">Home</a></li>
+      <li><a routerLink="/Blogs">Blogs</a></li>
+      <li><a routerLink="#">Contact</a></li>
+      <li><a routerLink="/login">Login</a></li>
+    </ul>
+  </div>
+  
+  
+  <app-sidebar [isOpen]="sidebarOpen" (close)="closeSidebar()"></app-sidebar>
+  <app-topbar [isOpen]="TopbarOpen"(close)="closeTopbar()"></app-topbar>

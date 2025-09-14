@@ -1,0 +1,97 @@
+/* .top-container {
+    position:fixed;
+    
+    top: -700px;
+    width: 550px;
+    height: 100%;
+    background-color: #333;
+    color: white;
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 0px;
+  }
+  
+  .top-container.open {
+    top: 0px;
+  }
+  
+  .top-container a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .top-container a:hover {
+    background-color: #575757;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 2px;
+    right: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    color: white;
+  }
+   */
+
+   .top-container {
+    position: absolute; /* Aligns relative to its nearest positioned ancestor */
+    top: 20px; /* Adjust this to match the height of your header */
+    left: 50%; /* Center it horizontally */
+    transform: translateX(-50%); /* Correct centering */
+    width: 80%; /* Adjust width to fit your design */
+    max-width: 600px; /* Restrict maximum width */
+    max-height: 400px;
+    overflow-y: scroll; 
+    overflow-x: hidden;
+    background-color: #333; /* Box background */
+    color: white; /* Text color */
+    border-radius: 10px; /* Rounded corners for a modern look */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Add a subtle shadow */
+    transition: top 0.3s ease, opacity 0.3s ease; /* Smooth slide and fade-in */
+    padding: 10px; /* Padding inside the box */
+    opacity: 0; /* Initially hidden */
+    pointer-events: none; /* Prevent interaction when hidden */
+    z-index: 50;
+}
+
+.top-container.open {
+    top: 60px; /* Slide down to the visible position */
+    opacity: 1; /* Make it visible */
+    pointer-events: auto; /* Allow interaction when visible */
+}
+
+.top-container a {
+    display: block; /* Links in a vertical stack */
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    background-color: #444; /* Slightly darker for link blocks */
+    margin-bottom: 10px; /* Spacing between links */
+    border-radius: 5px; /* Rounded corners for links */
+    transition: background-color 0.2s ease;
+}
+
+.top-container a:hover {
+    background-color: #575757; /* Highlight on hover */
+}
+
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    font-size: 40px;
+    cursor: pointer;
+    color: white;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 2px;
+}
+
+.close-btn:hover {
+    color: #ff5e57; /* Subtle red hover for close button */
+}

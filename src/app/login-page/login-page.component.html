@@ -1,0 +1,113 @@
+<!-- 
+
+<h4>login into the web page for geting the details</h4>
+<h1>login</h1>
+
+<form [formGroup]="loginForm" (ngSubmit)="onsubmitLogin()">
+  <div>
+    <input type="text" placeholder="Email" formControlName="email" />
+    <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched" class="text-danger">
+      Email is required and must be a valid email address.
+    </div>
+  </div>
+  <div>
+    <input type="text" placeholder="Password" formControlName="password" />
+    <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched" class="text-danger">
+      Password is required.
+    </div>
+  </div>
+  <div>
+    <button type="submit">sing in </button>
+  </div>
+ 
+</form> 
+
+  <div *ngIf="loginErrorMessage" class="text-danger">{{loginErrorMessage}}</div>
+
+<hr /> 
+
+
+
+<h1>Signup</h1>
+<form [formGroup]="signupForm" (ngSubmit)="onsubmitSignup()">
+  <div>
+    <input type="text" placeholder="Username" formControlName="username" />
+    <div *ngIf="signupForm.get('username')?.invalid && signupForm.get('username')?.touched" class="text-danger">
+      Username is required.
+    </div>
+  </div>
+  <div>
+    <input type="text" placeholder="Email" formControlName="email" />
+    <div *ngIf="signupForm.get('email')?.invalid && signupForm.get('email')?.touched" class="text-danger">
+      Email is required and must be a valid email address.
+    </div>
+  </div>
+  <div>
+    <input type="password" placeholder="Password" formControlName="password" />
+    <div *ngIf="signupForm.get('password')?.invalid && signupForm.get('password')?.touched" class="text-danger">
+      Password is required.
+    </div>
+  </div>
+  <div>
+    <button type="submit">Sign Up</button>
+  </div>
+</form>
+
+<div *ngIf="signupErrorMessage" class="text-danger">{{signupErrorMessage}}</div> -->
+
+<div class="container">
+  <div class="toggle-buttons">
+    <button (click)="toggleMode()" [class.active]="isLoginMode">Login</button>
+    <button (click)="toggleMode()" [class.active]="!isLoginMode">Signup</button>
+  </div>
+
+  <div *ngIf="isLoginMode">
+    <h1>Login</h1>
+    <form [formGroup]="loginForm" (ngSubmit)="onsubmitLogin()">
+      <div>
+        <input type="text" placeholder="Email" formControlName="email" />
+        <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched" class="text-danger">
+          Email is required and must be a valid email address.
+        </div>
+      </div>
+      <div>
+        <input type="password" placeholder="Password" formControlName="password" />
+        <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched" class="text-danger">
+          Password is required.
+        </div>
+      </div>
+      <div>
+        <button type="submit">Sign In</button>
+      </div>
+    </form>
+    <div *ngIf="loginErrorMessage" class="text-danger">{{loginErrorMessage}}</div>
+  </div>
+
+  <div *ngIf="!isLoginMode">
+    <h1>Signup</h1>
+    <form [formGroup]="signupForm" (ngSubmit)="onsubmitSignup()">
+      <div>
+        <input type="text" placeholder="Username" formControlName="username" />
+        <div *ngIf="signupForm.get('username')?.invalid && signupForm.get('username')?.touched" class="text-danger">
+          Username is required.
+        </div>
+      </div>
+      <div>
+        <input type="text" placeholder="Email" formControlName="email" />
+        <div *ngIf="signupForm.get('email')?.invalid && signupForm.get('email')?.touched" class="text-danger">
+          Email is required and must be a valid email address.
+        </div>
+      </div>
+      <div>
+        <input type="password" placeholder="Password" formControlName="password" />
+        <div *ngIf="signupForm.get('password')?.invalid && signupForm.get('password')?.touched" class="text-danger">
+          Password is required.
+        </div>
+      </div>
+      <div>
+        <button type="submit">Sign Up</button>
+      </div>
+    </form>
+    <div *ngIf="signupErrorMessage" class="text-danger">{{signupErrorMessage}}</div>
+  </div>
+</div>

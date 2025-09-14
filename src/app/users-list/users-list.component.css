@@ -1,0 +1,118 @@
+
+
+  .big-container {
+    background-color: #5ba09c;
+    padding: 0px;
+    text-align: center;
+    border: 0px dashed #333;
+    margin: 0px auto;
+    width: 100%;
+    height: 815px;
+    border-radius: 0px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    overflow: hidden; /* Hide content outside the visible area */
+    white-space: nowrap; /* Prevent line wrapping */
+    }
+  
+   
+  
+  .container img {
+    display: flex;
+    justify-content:flex;
+    align-items: center;
+   flex: 0 0 100%;
+    width: 100%; /* Adjust width as needed */
+    height: 915px;;
+     object-fit:contain; 
+     overflow: hidden; /* Hide content outside the visible area */
+     white-space: nowrap; /* Prevent line wrapping */
+    
+  }
+  .text-overlay {
+    position: absolute; /* Position relative to .big-container */
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Perfect centering */
+    color: white; /* Text color */
+    font-size: 2.5rem; /* Adjust font size */
+    font-weight: bold; /* Make it bold */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Add shadow for better readability */
+    z-index: 10; /* Ensure text is above the image */
+    text-align: center; /* Center-align text */
+    padding: 20px; /* Add some padding */
+    background: rgba(0, 0, 0, 0.5); /* Transparent background for better contrast */
+    border-radius: 15px; /* Rounded corners */
+    border: 2px solid rgba(248, 240, 240, 0.76); /* Add subtle border */
+    animation: fadeIn 2s ease-in-out; /* Add fade-in animation */
+}
+.text-overlay span {
+  font-size: 1.5rem;
+  font-weight: normal;
+  display: block; /* Ensure subheading is below the main heading */
+  background: linear-gradient(90deg, #db4722, #ca6d26); /* Gradient effect */
+  -webkit-background-clip: text; /* Clip gradient to text */
+  -webkit-text-fill-color: transparent; /* Make the text gradient visible */
+  margin-top: 10px;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translate(-50%, -40%);
+  }
+  to {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+  }
+}
+
+/* Scrolling Container */
+.scrolling-container {
+  margin: 20px auto;
+  padding: 10px;
+  width: 95%;
+  height: 200px;
+  overflow: hidden; /* Prevent scrollbars */
+  background-color: #eef;
+  border: 2px solid #99c;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Scrolling Wrapper */
+.scrolling-wrapper {
+  display: flex;
+  overflow: hidden; /* Hide content outside the visible area */
+  white-space: nowrap; /* Prevent line wrapping */
+  width: 100%;
+  scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+.card {
+  flex: 0 0 auto; /* Prevents shrinking */
+  margin: 10px; /* Adjust spacing between cards */
+  width: 400px; /* Adjust card size */
+  height: 180px; /* Adjust card size */
+  overflow: hidden; /* Ensures no overflow */
+  border: 1px solid #ddd; /* Optional border */
+  border-radius: 10px; /* Optional rounded corners */
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images are scaled properly */
+}
+/* Hover effect for the image link */
+.card :hover {
+  transform: scale(1.1); /* Slightly enlarge the link */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Add a shadow effect */
+}
+
+.card :hover img {
+  transform: scale(1.1); /* Slightly enlarge the image */
+  filter: brightness(0.8); /* Dim the image for a cool hover effect */
+}
+ 

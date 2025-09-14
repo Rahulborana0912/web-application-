@@ -1,0 +1,27 @@
+.search-bar {
+    display: flex;
+    align-items: center;
+    margin-left: 20px; /* Space between Explore Udaipur and the search bar */
+  }
+  
+  .search-bar input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px 0 0 8px; /* Rounded corners on the left */
+    outline: none;
+    width: 200px;
+  }
+  
+  .search-bar button {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    background-color: #007bff;
+    color: white;
+    border-radius: 0 8px 8px 0; /* Rounded corners on the right */
+    cursor: pointer;
+  }
+  
+  .search-bar button:hover {
+    background-color: #0056b3;
+  }
+  
